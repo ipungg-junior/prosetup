@@ -1,0 +1,9 @@
+{
+  "project_name": "yourproject",
+  "domain": "yourdomain.com",
+  "ssl_email": "your-email@example.com",
+  "project_root": "/home/user",
+  "venv_path": "/home/user",
+  "django_settings_module": "yourproject.settings",
+  "git_repo": "https://github.com/user/yourproject.git"
+}
